@@ -26,3 +26,14 @@
 docker build --build-context jdk.dir=/usr/local/soft/ -t servless-devs:jdk8-node22 .
 
 ```
+## 推送命令
+
+```shell
+docker psuh 290044632/servless-devs:jdk8-node22
+```
+
+## 拉取命令
+
+```shell
+docker pull 290044632/servless-devs:jdk8-node22
+```
